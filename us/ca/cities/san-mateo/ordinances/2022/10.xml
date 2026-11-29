@@ -609,7 +609,7 @@
     <include>
       <text>Individually Eligible and Contributor Buildings. For the purposes of <cite doc="City of San Mateo, Cal., Code" path="27.66">this chapter</cite>, the terms "individually eligible building" shall mean those buildings as identified in the City of San Mateo General Plan, buildings which are on the National Register of Historic Places (NRHP) or California Register of Historical Resources (CRHP), or buildings determined to be individually eligible for listing on the NRHP or CRHP through documentation contained in a historic resources report. "Contributor building" shall mean those buildings identified as such and located within the Downtown Historic District as adopted by resolution of the City Council and identified in the City of San Mateo General Plan.</text>
     </include>
-    <codify:replace path="27.66.020|(c)|text" codified:doc="City of San Mateo, Cal., Code" codified:path="|27.66.020|(c)">
+    <codify:replace path="27.66.020|(c)|text" codified:doc="City of San Mateo, Cal., Code" codified:path="|27.66.020">
       <text>Individually Eligible and Contributor Buildings. For the purposes of <cite doc="City of San Mateo, Cal., Code" path="27.66">this chapter</cite>, the terms "individually eligible building" shall mean those buildings as identified in the City of San Mateo General Plan, buildings which are on the National Register of Historic Places (NRHP) or California Register of Historical Resources (CRHP), or buildings determined to be individually eligible for listing on the NRHP or CRHP through documentation contained in a historic resources report. "Contributor building" shall mean those buildings identified as such and located within the Downtown Historic District as adopted by resolution of the City Council and identified in the City of San Mateo General Plan.</text>
     </codify:replace>
   </section>
@@ -619,7 +619,7 @@
     <include>
       <text>For the purposes of <cite doc="City of San Mateo, Cal., Code" path="27.66">this chapter</cite>, the terms "individually eligible building" and "contributor building" and "Downtown Historic District" shall mean those buildings and district identified as such by resolution of the City Council, identified in the City of San Mateo Downtown Specific Plan, or as determined to be listed or individually eligible for listing on the NRHP or CRHP through documentation contained in a historic resources report.</text>
     </include>
-    <codify:replace path="27.66.020|(d)|text" codified:doc="City of San Mateo, Cal., Code" codified:path="|27.66.020|(d)">
+    <codify:replace path="27.66.020|(d)|text" codified:doc="City of San Mateo, Cal., Code" codified:path="|27.66.020">
       <text>For the purposes of <cite doc="City of San Mateo, Cal., Code" path="27.66">this chapter</cite>, the terms "individually eligible building" and "contributor building" and "Downtown Historic District" shall mean those buildings and district identified as such by resolution of the City Council, identified in the City of San Mateo Downtown Specific Plan, or as determined to be listed or individually eligible for listing on the NRHP or CRHP through documentation contained in a historic resources report.</text>
     </codify:replace>
   </section>
@@ -665,14 +665,14 @@
   </procedural-data>
   <codify:replace applicability="2022-11-02" doc="City of San Mateo, Cal., Code" path="27.21|heading" history="false" codified:doc="City of San Mateo, Cal., Code" codified:path="|27.21">
     <heading>TWO-UNIT DEVELOPMENT RESIDENTIAL OVERLAY DISTRICT – R1 DISTRICTS</heading>
-    <annotation app="2026-02-03" doc="Editor Action 2026-02-03" eff="2026-02-03" path="" type="History" display="false"/>
+    <annotation app="2026-02-03" doc="Editor Action 2026-02-03" eff="2026-02-03" path="" target-path="" type="History" display="false"/>
   </codify:replace>
-  <codify:replace applicability="2022-11-02" doc="City of San Mateo, Cal., Code" path="27.21|I|heading" history="false" codified:doc="City of San Mateo, Cal., Code" codified:path="|I">
+  <codify:replace applicability="2022-11-02" doc="City of San Mateo, Cal., Code" path="27.21|I|heading" history="false" codified:doc="City of San Mateo, Cal., Code" codified:path="|27.21|I">
     <heading>TWO-UNIT DEVELOPMENT</heading>
-    <annotation app="2026-02-03" doc="Editor Action 2026-02-03" eff="2026-02-03" path="" type="History" display="false"/>
+    <annotation app="2026-02-03" doc="Editor Action 2026-02-03" eff="2026-02-03" path="" target-path="" type="History" display="false"/>
   </codify:replace>
-  <codify:replace applicability="2022-11-02" doc="City of San Mateo, Cal., Code" path="27.21|II|heading" history="false" codified:doc="City of San Mateo, Cal., Code" codified:path="|II">
+  <codify:replace applicability="2022-11-02" doc="City of San Mateo, Cal., Code" path="27.21|II|heading" history="false" codified:doc="City of San Mateo, Cal., Code" codified:path="|27.21|II">
     <heading>URBAN LOT SPLITS</heading>
-    <annotation app="2026-02-03" doc="Editor Action 2026-02-03" eff="2026-02-03" path="" type="History" display="false"/>
+    <annotation app="2026-02-03" doc="Editor Action 2026-02-03" eff="2026-02-03" path="" target-path="" type="History" display="false"/>
   </codify:replace>
 </document>

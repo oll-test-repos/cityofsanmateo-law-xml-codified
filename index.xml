@@ -7,25 +7,25 @@
       <email>help@openlawlib.org</email>
     </contact>
     <canonical-urls>
-      <xml-bulk>https://github.com/cityofsanmateo/law-xml</xml-bulk>
-      <html-bulk>https://github.com/cityofsanmateo/law-html</html-bulk>
+      <xml-bulk>https://github.com/oll-test-repos/cityofsanmateo-law-xml</xml-bulk>
+      <html-bulk>https://github.com/oll-test-repos/cityofsanmateo-law-html</html-bulk>
       <html>
         <current>https://law.cityofsanmateo.org</current>
         <historical>
           <historic end="2022-12-21">https://sanmateo.ca.us.open.law</historic>
         </historical>
       </html>
-      <static-assets>https://github.com/cityofsanmateo/law-static-assets</static-assets>
-      <law-git>https://github.com/cityofsanmateo/law.git</law-git>
+      <static-assets>https://github.com/oll-test-repos/cityofsanmateo-law-static-assets</static-assets>
+      <law-git>git@github.com:oll-test-repos/cityofsanmateo-law.git</law-git>
     </canonical-urls>
     <history-start>2018-03-05</history-start>
     <build xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
       <repositories>
-        <repository name="cityofsanmateo/law-xml" commit="365e7caa76612aad746241698123c8db5a32e31e"/>
+        <repository name="cityofsanmateo/law-xml" commit="b2d8828651886dadd0134e978528382de5c80246"/>
       </repositories>
-      <platform version="2.20.1" reproducible="true"/>
-      <build-date>2026-04-21</build-date>
-      <codified-date>2026-04-15</codified-date>
+      <platform version="2.23.3.dev299" reproducible="false"/>
+      <build-date>2026-11-29</build-date>
+      <codified-date>2027-01-01</codified-date>
       <publication>publication/2026-04-21</publication>
     </build>
   </meta>
